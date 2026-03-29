@@ -103,33 +103,33 @@ Aller sur le forum de Jeedom [ici](https://community.jeedom.com/t/plugin-wifilig
 Mi.Light/EasyBulb/LimitlessLED :
 -   Toutes les fonctionnalités sont prises en compte par le plugin (avec les ibox1 et 2 et avec le pont DIY Milight-hub)
 -   Le pont MiBoxer n'est pas compatible
--	Les contrôleurs de Led Milight(du type YL etc.) sans pont.
+-	Les contrôleurs de Led Milight(du type YL etc.) sans pont
 
 LW12/Lagute :
--   La programmation des modes custom n'est pas possible, il faut utiliser l'application fournie avec le contrôleur (Magic Home). Cependant, les modes customs peuvent être déclenchés avec le plugin.
--   Il existe plusieurs versions de LW12 qui peuvent ne pas être compatibles avec le plugin.
+-   La programmation des modes custom n'est pas possible, il faut utiliser l'application fournie avec le contrôleur (Magic Home). Cependant, les modes customs peuvent être déclenchés avec le plugin
+-   Il existe plusieurs versions de LW12 qui peuvent ne pas être compatibles avec le plugin
 
 Magic UFO, MagicHome et Arilux AL-C01/02/03/04/06/10 :
--   La programmation des modes custom, le mode radio et les timers ne sont pas gérés. Il faut utiliser l'application fournie avec le contrôleur (Magic Home). Cependant, les modes customs peuvent être déclenchés avec le plugin.
--   Il existe différents modèles qui peuvent ne pas être compatibles avec le plugin.
+-   La programmation des modes custom, le mode radio et les timers ne sont pas gérés. Il faut utiliser l'application fournie avec le contrôleur (Magic Home). Cependant, les modes customs peuvent être déclenchés avec le plugin
+-   Il existe différents modèles qui peuvent ne pas être compatibles avec le plugin
 -	Certains périphériques compatibles Magic Home sont incompatibles car ne fonctionnent plus qu'avec le cloud
 
 Xiaomi Yeelight :
--   Les commandes HSV ne sont pas gérées. Flow et scène le sont en créant des commandes avec le code JSON correspondant à l'effet recherché (voir la documentation de l'API YeeLight).
--   La lampe de chevet Xiaomi de première version n'est pas compatible.
--   La lampe de bureau Xiaomi Mijia est partiellement compatible (pas de retour d'état complet).
+-   Les commandes HSV ne sont pas gérées. Flow et scène le sont en créant des commandes avec le code JSON correspondant à l'effet recherché (voir la documentation de l'API YeeLight)
+-   La lampe de chevet Xiaomi de première version n'est pas compatible
+-   La lampe de bureau Xiaomi Mijia est partiellement compatible (pas de retour d'état complet)
 
 Wifi 320/370 :
 -   Le retour d'état des modes scènes n'est pas géré, seul ON/OFF est géré.
--   Il existe différents modèles qui peuvent ne pas être compatibles avec le plugin.
+-   Il existe différents modèles qui peuvent ne pas être compatibles avec le plugin
 
 H810 :
 -   les jeux de scène ne sont pas gérés.
--   Il existe différents modèles qui peuvent ne pas être compatibles avec le plugin.
+-   Il existe différents modèles qui peuvent ne pas être compatibles avec le plugin
 
 Kasa :
 -   Les timers ne sont pas gérés.
--   Les informations de consommation électrique ne sont pas gérées pour les ampoules.
+-   Les informations de consommation électrique ne sont pas gérées pour les ampoules
 
 Extel Meli :
 -   La partie son de la lampe n'est pas prise en compte
@@ -138,19 +138,22 @@ Xiaomi Philips :
 -   Toutes les fonctionnalités sont prises en compte
 
 Contrôleurs de pixel strip leds compatibles Magic Home :
--   les scènes custom ne sont pas gérées.
+-   les scènes custom ne sont pas gérées
 
-Périphériques compatibles Tuya Smartlife :
--   toutes les commandes des périphériques validés (voir le forum) du firmware 1.0 et du firmware 2.0 sont compatibles (en particulier les prises Neo CoolCam).
--   non compatibles avec les périphériques cloud, en particulier les capteurs d'ouverture
+Périphériques Wifi Tuya Smartlife :
+-   toutes les commandes des périphériques validés (voir le forum) du firmware 1.0 à 3.0 sont compatibles
+-   non compatibles avec les périphériques cloud, en particulier les capteurs wifi à piles
+
+Passerelle Wifi Tuya et périphériques Zigbee :
+-   toutes les commandes des périphériques validés (voir le forum) du firmware 1.0 à 3.0 sont compatibles
 
 Sonoff DIY :
--   Basic R3 avec le firmware 3.3.0 périphériques avec un seul contact.
+-   Basic R3 avec le firmware 3.3.0 périphériques avec un seul contact
 
 Ewelink et Sonoff LAN :
 -   périphériques avec le firmware 3.0.1 (liste donnée ci-après dans le paragraphe eWelink)
 -   non compatible zigbee
--   non compatibles avec les périphériques cloud, en particulier les capteurs d'ouverture et les lampes ou strip leds.
+-   non compatibles avec les périphériques cloud, en particulier les capteurs d'ouverture et les lampes ou strip leds
 
 Meross :
 -   commande de volets roulant : fonctionnement partiel
@@ -159,9 +162,6 @@ Meross :
 Nanoleaf Aurora :
 -   Rythm non implantés
 
-Passerelle Wifi Tuya et périphériques Zigbee :
--   La configuration est manuelle ou semi-automatique sauf pour un nombre limité de périphériques.
-
 Wiz :
 - seule la lampe a été testée, en attente de retours des utilisateurs pour les autres périphériques
 
@@ -169,9 +169,13 @@ myStrom :
 - seule la prise commandée a été testée, en attente de retours des utilisateurs pour les autres périphériques
 
 Govee cloud :
-- la connexion avec les produits se fait via le cloud et nécessite internet.
+- la connexion avec les produits se fait via le cloud et nécessite internet
 - seules les commandes On/Off intensité couleur et température de couleur fonctionnent
 - ces commandes ne fonctionnent pas sur tous les modules Govee
+
+Govee LAN :
+- seule les périphériques listés ci-après sont garantis
+- certaines commandes somplexes sont non fonctionnelles
 
 # Configuration du module wifi
 
@@ -441,7 +445,7 @@ Kasa :
 -   ampoules KL50 KL60 KL110 KL120 KL130 LB100 LB110 LB120 LB130
 -   prises HS100 HS110 KP105 KP110
 
-Dans l'application Tapo il est nÃ©cessaire d'activer la compatibilitÃ© tierce dans les services tiers dans le profil. Sur les anciennes applis, ne pas utiliser ou supprimer la double authentification avec les applications Tapo/Kasa. Les effets ne fonctionnent pas, mÃªme si les commandes sont crÃ©Ã©es par le plugin.
+Dans l'application Tapo il est nécessaire d'activer la compatibilité tierce dans les services tiers dans le profil. Sur les anciennes applis, ne pas utiliser ou supprimer la double authentification avec les applications Tapo/Kasa. Les effets ne fonctionnent pas, même si les commandes sont créées par le plugin.
 
 Pour les périphériques avec le firmware déployé vers novembre 2023, utiliser Tapo V2. L'inclusion trouve normalement le bon firmware. Il peut être nécessaire au préalable de se connecter à l'appli mobile pour que l'accès au cloud fonctionne.
 
@@ -491,10 +495,12 @@ Les périphériques compatibles sont :
 - interrupteurs MSS510 MSS550
 - diffuseurs MOD100 MOD150
 - thermostat MTS200
-- hub : MSH300
+- hub : MSH300/400/450
    - capteur de température MS100
    - têtes thermostatiques : MTS100 MTS150
-   - détecteur fumée : GS559A en beta tester les informations de fumée et de chaleur
+   - détecteur fumée : GS559A en beta : tester les informations de fumée et de chaleur
+   - ouverture de porte : MS200
+   - fuite d'eau : MS405
 - purificateur MAP100 beta à tester
 - humidificateur MSXH0 beta à tester  
 
@@ -502,7 +508,7 @@ D'autres périphériques peuvent être rendus compatibles : contacter le dévelo
 
 Dans l'application Meross, il faut supprimer la double authentification.
 
-Il faut créer un périphérique dans le plugin pour chaque prise commandée et lui affecter un canal de 1 à n correspondant aux n prises de la multiprise. Le canal 0 est utilisé pour actionner toutes les prises en même temps.
+Pour chaque prise commandée, il faut créer un périphérique dans le plugin et lui affecter un canal de 1 à n correspondant aux n prises de la multiprise. Le canal 0 est utilisé pour actionner toutes les prises en même temps.
 Attention : certaines prises anciennes ont un comportement différent, utiliser la version V1 dans le sous type.
 
 
@@ -510,12 +516,12 @@ Attention : certaines prises anciennes ont un comportement différent, utiliser 
 Ne pas créer de nouveaux périphériques avec cette option, utiliser de préférence Meross V2, ce type est présent pour assurer la compatibilité avec les périphériques configurés avant l'arrivée de la V2. Aucune aide ne sera donnée pour trouver les paramètres nécessaires à ce type.
 
 ## type "Meross V2" pour tout firmware y compris 2.2.2
-Afin d'obtenir une clé, il faut renseigner les identifiant (login) et mot de passe (Meross n'accepte pas certains caractères spéciaux dans le mot de passe) du compte Meross dans la configuration du plugin. Cliquer ensuite sur getKey dans l'onglet des commandes de chaque périphérique. La clé est récupérée des serveurs Meross et sauvegardée dans le champ Clé. Vous pouvez recopier cette clé dans tous vos périphériques Meross et effacer les login et mot de passe, mais alors il ne faut plus cliquer sur getKey.
+Afin d'obtenir une clé, il faut renseigner les identifiant (login) et mot de passe (Meross n'accepte pas certains caractères spéciaux dans le mot de passe) du compte Meross dans la configuration du plugin. Cliquer ensuite sur getKey dans l'onglet des commandes de chaque périphérique. La clé est récupérée depuis les serveurs Meross et sauvegardée dans le champ Clé. Vous pouvez recopier cette clé dans tous vos périphériques Meross et effacer les login et mot de passe, mais alors il ne faut plus cliquer sur getKey.
 
 Attention : des utilisations répétées du getKey peuvent produire un blocage d'accès aux serveurs Meross qui peut durer plusieurs heures. Faire une copie de la Clé sur tous vos périphériques Meross, elle dépend du compte utilisateur et pas du périphérique.
 
 ## Hub Meross 
-Pour les équipements reliés au hub Meross MSH300 et après avoir indiqué son adresse ip et l'avoir sauvegardé, faire un appui sur getKey qui récupère la clé et tous les périphériques reliés au Hub. Lors de l'ajout d'un nouveau périphérique au hub, faire simplement getKey pour le créer dans le plugin.
+Pour les équipements reliés aux hub Meross et après avoir indiqué son adresse ip et l'avoir sauvegardé, faire un appui sur getKey qui récupère la clé et tous les périphériques reliés au Hub. Lors de l'ajout d'un nouveau périphérique au hub, faire simplement getKey pour le créer dans le plugin.
 
 
 # Sonoff en mode DIY
@@ -641,13 +647,13 @@ Dans la configuration du plugin, renseigner ces 2 paramètres dans la partie Tuy
 - les périphériques Wifi et donc non Zigbee qui sont sur **pile** sont purement cloud (capteurs de fermeture, de porte, de température par exemple) seront intégrés mais le plugin ne pourra pas y accéder
 - si l'adresse IP est à 0.0.0.0 c'est que Jeedom n'a pas accès au périphérique, c'est probablement la configuration réseau à reconsidérer. Noter que l'adresse IP 0.0.0.0 est aussi affectée aux périphériques de firmware  <3.3. et aux périphériques non compatibles. Afin de tester cette accessibilité, voir [ici](https://community.jeedom.com/t/soucis-plugin-wifilightv2/83734/7?u=bernardfr.caron), si le périphérique ne l'est pas, c'est qu'il n'est pas compatible ou qu'une configuration réseau empêche le dialogue entre lui et la box Jeedom. 
 - Le plugin utilise deux méthodes pour inclure les périphériques, pouvant créer des doublons dans les commandes. Il suffit de supprimer les commandes inutiles.
-- les périphériques avec des informations codées (partie actionneur des alarmes en général) ne sont pas gérés
-- les périphériques ayant des informations non standard (peut éventuellement être résolu avec un bloc code dans un scénario) ne sont pas gérés
+- les périphériques avec des informations codées (partie actionneur des alarmes en général) ne sont pas gérés.
+- les périphériques ayant des informations non standard (peut éventuellement être résolu avec un bloc code dans un scénario) ne sont pas gérés.
 - le plugin ne décode pas les commandes complexes et met alors dans paramètres l’information brute provenant du cloud Tuya
-- les périphériques multicanaux (multiprises, interrupteurs multiples) inclus par le plugin via le cloud Tuya sont regroupés dans le même périphérique
+- les périphériques multicanaux (multiprises, interrupteurs multiples) inclus par le plugin via le cloud Tuya sont regroupés dans le même périphérique.
 - si un périphérique de même devId existe déjà, l'inclusion ne se fera pas.
-- les couleurs suivant les 3 formats connus sont créées ainsi que les commandes saturation et intensité liées
-- la suppression d'une commande créée par le plugin via le cloud Tuya ne peut plus être recréée
+- les couleurs suivant les 3 formats connus sont créées ainsi que les commandes saturation et intensité liées.
+- la suppression d'une commande créée par le plugin via le cloud Tuya ne peut plus être recréée.
 - le min et le max d'une valeur numérique sont remontés depuis le cloud. Selon les besoins, modifier les paramètres #slider# et #value# ainsi que le min et max Jeedom. Cette partie est à améliorer avec les retours des utilisateurs.
 
 
@@ -656,7 +662,7 @@ Dans la configuration du plugin, renseigner ces 2 paramètres dans la partie Tuy
 
 
 ### Scrutation précise d'un évènement
-Lorsque l'option "interrogation de l'état" est cochée, le plugin interroge le périphérique toutes les 12 secondes. Ceci permet, par exemple, de récupérer la consommation d'un périphérique lorsque celui-ci ne l'envoie pas régulièrement. Il faut néanmoins faire attention, ceci peut vider la batterie des périphériques sur batterie. Pour certains périphériques qui mesurent la puissance consommée, l'ouverture de l'application mobile est nécessaire pour que les données soient transmises au plugin.
+Lorsque l'option "interrogation de l'état" est cochée, le plugin interroge le périphérique toutes les 12 secondes. Ceci permet, par exemple, de récupérer la consommation d'un périphérique lorsque celui-ci ne l'envoie pas régulièrement. Il faut néanmoins faire attention, ceci peut vider la batterie des périphériques zigbee sur batterie. Pour certains périphériques qui mesurent la puissance consommée, l'ouverture de l'application mobile est nécessaire pour que les données soient transmises au plugin.
 
 ## Création manuelle ou semi manuelle des périphériques Tuya et Tuya/Zigbee
 

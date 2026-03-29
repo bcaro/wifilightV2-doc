@@ -10,6 +10,9 @@ Si rien n'est présent dans le changelog lors d'une mise à jour stable :
 
 Ne jamais utiliser la version beta sans échange avec le développeur. Elle sert à tester de nouvelles configurations ou de nouvelles marques avec les utilisateurs. Le principe du plugin est que la collaboration avec un utilisateur profite ensuite à tous les autres.
 
+1.96y 2026-03-10 (Jeedom V4.2)
+- \[UPDATE]Ajout Hub Meross MSH400 et les deux modules d'ouverture de porte : MS200 et de détection de fuite d'eau : MS405
+
 1.96x 2026-03-07 (Jeedom V4.2)
 - \[UPDATE]Ajout Hub Meross MSH450
 
